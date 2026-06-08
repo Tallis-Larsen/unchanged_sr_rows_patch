@@ -5,6 +5,21 @@ app_description = "Adds a toggle to allow unchanged Stock Reconciliation rows to
 app_email = "tallisblarsen@gmail.com"
 app_license = "agpl-3.0"
 
+fixtures = [
+	{
+		"dt": "Custom Field",
+		"filters": [
+			["dt", "=", "Stock Settings"],
+			["fieldname", "in", ["column_break_sr_patch", "remove_unchanged_stock_reconciliation_entries"]],
+		],
+	}
+]
+
+extend_doctype_class = {
+	"Stock Reconciliation": "unchanged_sr_rows_patch.overrides.stock_reconciliation.StockReconciliationPatch"
+}
+
+
 # Apps
 # ------------------
 
