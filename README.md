@@ -7,8 +7,7 @@ Adds a toggle to allow unchanged Stock Reconciliation rows to be saved.
 You can install this app using the [bench](https://github.com/frappe/bench) CLI:
 
 ```bash
-cd $PATH_TO_YOUR_BENCH
-bench get-app $URL_OF_THIS_REPO --branch version-16
+bench get-app https://github.com/Tallis-Larsen/unchanged_sr_rows_patch --branch version-16
 bench install-app unchanged_sr_rows_patch
 ```
 
